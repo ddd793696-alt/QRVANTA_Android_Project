@@ -1,10 +1,14 @@
 <resources>
-    <style name="AppTheme" parent="@android:style/Theme.Material.Light.NoActionBar">
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
         <item name="android:fontFamily">sans</item>
-        <item name="android:colorAccent">#E53935</item>
-        <item name="android:navigationBarColor">#F7F7F8</item>
-        <item name="android:statusBarColor">#F7F7F8</item>
-        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">#C91D2D</item>
+        <item name="android:navigationBarColor">#101014</item>
+        <item name="android:windowLightStatusBar">false</item>
         <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="Theme.QRVANTA.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#E52335</item>
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+        <item name="postSplashScreenTheme">@style/AppTheme</item>
     </style>
 </resources>

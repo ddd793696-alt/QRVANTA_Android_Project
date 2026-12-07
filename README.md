@@ -1,23 +1,12 @@
-# QRVANTA Android project
+# QRVANTA
 
-This is an Android Studio project wrapping the supplied UPI QR Generator specification in a native Android WebView.
+QRVANTA creates UPI payment QR images. It does not process or verify payments.
 
-## Included
-- UPI ID and INR amount validation
-- Local browser QR rendering using QRCode.js CDN
-- QR PNG download
-- Share UPI payment URI through Android share sheet
-- Red/white responsive interface and payment-safety notice
+- Package: `com.qrvanta.app`
+- Version: `1.0.0`
+- App launcher icon and launch splash branding
+- QR image saving to Pictures/QRVANTA on Android 10+ using MediaStore (no broad storage permission)
+- Share QR image using Android share sheet
+- Android build workflow: `.github/workflows/android-build.yml`
 
-## Build
-Open this folder in Android Studio, allow Gradle sync, then:
-- APK: Build > Build Bundle(s) / APK(s) > Build APK(s)
-- Play Store AAB: Build > Generate Signed Bundle / APK > Android App Bundle
-
-Application ID: `com.qrvanta.app`
-Version: `1.0.0` (versionCode 1)
-
-## Important
-The QR library is loaded from a CDN, so the first QR generation requires an internet connection. The app does not process payments or verify payment success.
-
-A Play Store upload requires a signed release AAB. Create and securely back up your own upload keystore in Android Studio. Never share the keystore or passwords publicly.
+The QR library is loaded from a CDN, so an internet connection is needed when generating QR codes.
